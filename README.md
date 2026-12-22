@@ -26,3 +26,13 @@ We design and build premium, fast and fully-tested websites for businesses — e
 Restaurant, salon, fashion, online shop and mobile store samples are available on request — ask us and we will share a live demo for your business type.
 
 📍 Lahore, Pakistan
+
+## Live demos
+
+- 🌊 WaveSync — https://wavesyncpro.netlify.app
+- 🍽️ Fork & Flame (restaurant) — https://forkflamepro.netlify.app
+- 💇 Rosewood Salon & Spa — https://rosewoodsalon.netlify.app
+- 🛒 ShopSphere (online shop) — https://shopspherepro.netlify.app
+- 👗 Nooré (fashion) — https://noorefashion.netlify.app
+- 📱 NOVARA (mobile & accessories) — https://novaramobile.netlify.app
+- 🧑‍💻 HRMS Pro (employee management) — https://hrmsprodemo.netlify.app
