@@ -29,10 +29,10 @@ Restaurant, salon, fashion, online shop and mobile store samples are available o
 
 ## Live demos
 
-- 🌊 WaveSync — https://wavesyncpro.netlify.app
-- 🍽️ Fork & Flame (restaurant) — https://forkflamepro.netlify.app
-- 💇 Rosewood Salon & Spa — https://rosewoodsalon.netlify.app
-- 🛒 ShopSphere (online shop) — https://shopspherepro.netlify.app
-- 👗 Nooré (fashion) — https://noorefashion.netlify.app
-- 📱 NOVARA (mobile & accessories) — https://novaramobile.netlify.app
-- 🧑‍💻 HRMS Pro (employee management) — https://hrmsprodemo.netlify.app
+- 🌊 WaveSync — https://wavesyncpro.pages.dev
+- 🍽️ Fork & Flame (restaurant) — https://forkflamepro.pages.dev
+- 💇 Rosewood Salon & Spa — https://rosewoodsalon.pages.dev
+- 🛒 ShopSphere (online shop) — https://shopspherepro.pages.dev
+- 👗 Nooré (fashion) — https://noorefashion.pages.dev
+- 📱 NOVARA (mobile & accessories) — https://novaramobile.pages.dev
+- 🧑‍💻 HRMS Pro (employee management) — https://hrmsprodemo.pages.dev
